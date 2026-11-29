@@ -65,7 +65,4 @@ This plugin was tested on the version of IngeTrazo 0.6.4.2.
 
 ## Installation
 
-1. Rename the provided file, for example:
-
-   ```text
-   fluid_painting.py
+The Python file must be moved to the IngeTrazo plugins folder.
